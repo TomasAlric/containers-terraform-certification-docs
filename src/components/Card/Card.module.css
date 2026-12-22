@@ -1,0 +1,6 @@
+.card {
+  height: 100%;
+  background: var(--ifm-card-background-color);
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+}

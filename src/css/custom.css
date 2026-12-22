@@ -1,0 +1,62 @@
+:root {
+  --ifm-color-primary: #2454a4;
+  --ifm-color-primary-dark: #204b94;
+  --ifm-color-primary-darker: #1e478c;
+  --ifm-color-primary-darkest: #193a73;
+  --ifm-color-primary-light: #285db4;
+  --ifm-color-primary-lighter: #2a61bc;
+  --ifm-color-primary-lightest: #386ece;
+  --ifm-heading-line-height: 1.25;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #a8c7ff;
+  --ifm-color-primary-dark: #88b3ff;
+  --ifm-color-primary-darker: #78a8ff;
+  --ifm-color-primary-darkest: #4989ff;
+  --ifm-color-primary-light: #c8dbff;
+  --ifm-color-primary-lighter: #d8e6ff;
+  --ifm-color-primary-lightest: #edf4ff;
+  --ifm-background-color: #141922;
+  --ifm-background-surface-color: #1c2430;
+}
+
+.navbar__brand {
+  min-width: 0;
+}
+
+.navbar__title {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.markdown table {
+  max-width: 100%;
+}
+
+.markdown code {
+  overflow-wrap: anywhere;
+}
+
+:where(a, button, input, summary):focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
+.custom-card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.footer__link-item {
+  line-height: 1.9;
+}
+
+@media (max-width: 520px) {
+  .navbar__inner .navbar__title {
+    display: none;
+  }
+
+  .navbar__inner .navbar__search-input {
+    width: clamp(9rem, 45vw, 12rem);
+  }
+}
